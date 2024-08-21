@@ -1,1 +1,1 @@
-Welcome to the Minecraft-World-API wiki!
+Welcome to the Minecraft World API wiki!
