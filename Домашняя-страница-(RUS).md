@@ -1,1 +1,0 @@
-Добро пожаловать на вики Minecraft World API!
